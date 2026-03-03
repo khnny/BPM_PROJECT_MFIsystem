@@ -1,0 +1,11 @@
+{
+    "name": "lenden/mfi-system",
+    "description": "LenDen MFI System",
+    "require": {
+        "php": ">=7.4",
+        "fpdf/fpdf": "^1.8"
+    },
+    "autoload": {
+        "classmap": []
+    }
+}
